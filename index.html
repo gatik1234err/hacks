@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaHack 2026 | 36-Hour Hackathon at MIT</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">NovaHack</div>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#tracks">Tracks</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#prizes">Prizes</a>
+                <a href="#sponsors">Sponsors</a>
+                <a href="#faq">FAQ</a>
+            </div>
+            <button class="nav-register" onclick="openModal()">Register</button>
+            <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Somaiya, Vidyavihar</div>
+            <h1 class="hero-title">NovaHack 2026</h1>
+            <p class="hero-subtitle">36 hours to build the future.</p>
+            <div class="hero-date">June 17, 2026</div>
+            <div class="hero-fee">Entry: ₹3,000 per team</div>
+            <div class="countdown" id="countdown">
+                <div class="countdown-item"><span id="days">00</span><small>Days</small></div>
+                <div class="countdown-item"><span id="hours">00</span><small>Hours</small></div>
+                <div class="countdown-item"><span id="minutes">00</span><small>Minutes</small></div>
+                <div class="countdown-item"><span id="seconds">00</span><small>Seconds</small></div>
+            </div>
+            <div class="hero-actions">
+                <button class="btn-primary" onclick="openModal()">Apply Now</button>
+                <button class="btn-secondary" onclick="document.getElementById('schedule').scrollIntoView({behavior:'smooth'})">View Schedule</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">About</span>
+                <h2 class="section-title">What is NovaHack?</h2>
+                <p class="section-desc">NovaHack is MIT's premier spring hackathon — 500 hackers, 36 hours, and a shared mission to build something that matters.</p>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Hackers</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">36</span>
+                    <span class="stat-label">Hours</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">₹5L</span>
+                    <span class="stat-label">Prize Pool</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">₹3k</span>
+                    <span class="stat-label">Per Team Entry</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tracks" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Tracks</span>
+                <h2 class="section-title">Choose Your Challenge</h2>
+                <p class="section-desc">Four tracks, infinite possibilities. Pick the one that excites you most.</p>
+            </div>
+            <div class="tracks-grid">
+                <div class="track-card">
+                    <div class="track-icon">🌐</div>
+                    <h3 class="track-title">Web3 & Blockchain</h3>
+                    <p>Decentralized apps, smart contracts, and the next generation of the internet.</p>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon">🤖</div>
+                    <h3 class="track-title">AI & Machine Learning</h3>
+                    <p>Intelligent systems, computer vision, NLP, and everything in between.</p>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon">🔬</div>
+                    <h3 class="track-title">Health & Biotech</h3>
+                    <p>Tech that heals — from digital diagnostics to bioinformatics tools.</p>
+                </div>
+                <div class="track-card">
+                    <div class="track-icon">🌍</div>
+                    <h3 class="track-title">Social Impact</h3>
+                    <p>Climate tech, education, accessibility — build for a better world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="schedule" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Schedule</span>
+                <h2 class="section-title">The Weekend Breakdown</h2>
+            </div>
+            <div class="schedule">
+                <div class="schedule-day">
+                    <h3>Friday, May 15</h3>
+                    <div class="schedule-item"><span class="schedule-time">5:00 PM</span><span>Doors Open & Check-in</span></div>
+                    <div class="schedule-item"><span class="schedule-time">6:30 PM</span><span>Opening Ceremony</span></div>
+                    <div class="schedule-item"><span class="schedule-time">7:30 PM</span><span>Dinner + Team Formation</span></div>
+                    <div class="schedule-item"><span class="schedule-time">9:00 PM</span><span>Hacking Begins!</span></div>
+                </div>
+                <div class="schedule-day">
+                    <h3>Saturday, May 16</h3>
+                    <div class="schedule-item"><span class="schedule-time">12:00 AM</span><span>Midnight Snack</span></div>
+                    <div class="schedule-item"><span class="schedule-time">9:00 AM</span><span>Breakfast</span></div>
+                    <div class="schedule-item"><span class="schedule-time">12:00 PM</span><span>Workshops</span></div>
+                    <div class="schedule-item"><span class="schedule-time">7:00 PM</span><span>Dinner</span></div>
+                </div>
+                <div class="schedule-day">
+                    <h3>Sunday, May 17</h3>
+                    <div class="schedule-item"><span class="schedule-time">9:00 AM</span><span>Hacking Ends</span></div>
+                    <div class="schedule-item"><span class="schedule-time">10:00 AM</span><span>Judging</span></div>
+                    <div class="schedule-item"><span class="schedule-time">2:00 PM</span><span>Closing Ceremony</span></div>
+                    <div class="schedule-item"><span class="schedule-time">4:00 PM</span><span>Wrap Up</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="prizes" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Prizes</span>
+                <h2 class="section-title">What You Can Win</h2>
+            </div>
+            <div class="prizes-grid">
+                <div class="prize-card">
+                    <div class="prize-place">1st</div>
+                    <div class="prize-amount">₹2,00,000</div>
+                    <div class="prize-label">Overall Winner</div>
+                </div>
+                <div class="prize-card">
+                    <div class="prize-place">2nd</div>
+                    <div class="prize-amount">₹1,00,000</div>
+                    <div class="prize-label">Runner Up</div>
+                </div>
+                <div class="prize-card">
+                    <div class="prize-place">3rd</div>
+                    <div class="prize-amount">₹50,000</div>
+                    <div class="prize-label">Third Place</div>
+                </div>
+                <div class="prize-card">
+                    <div class="prize-place">🏆</div>
+                    <div class="prize-amount">₹25,000</div>
+                    <div class="prize-label">Per Track Winner</div>
+                </div>
+                <div class="prize-card">
+                    <div class="prize-place">⭐</div>
+                    <div class="prize-amount">₹15,000</div>
+                    <div class="prize-label">Best Beginner</div>
+                </div>
+                <div class="prize-card">
+                    <div class="prize-place">💡</div>
+                    <div class="prize-amount">₹10,000</div>
+                    <div class="prize-label">Most Creative</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sponsors" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Sponsors</span>
+                <h2 class="section-title">Our Partners</h2>
+                <p class="section-desc">Interested in sponsoring? <a href="mailto:sponsors@novahack.io">Drop us a line.</a></p>
+            </div>
+            <div class="sponsors-grid">
+                <div class="sponsor-card">Google</div>
+                <div class="sponsor-card">Microsoft</div>
+                <div class="sponsor-card">Meta</div>
+                <div class="sponsor-card">Stripe</div>
+                <div class="sponsor-card">Vercel</div>
+                <div class="sponsor-card">GitHub</div>
+                <div class="sponsor-card">Fig<span class="sponsor-accent">ma</span></div>
+                <div class="sponsor-card">AWS</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section section-dark">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Got Questions?</h2>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">Who can attend?<span class="faq-arrow">▾</span></button>
+                    <div class="faq-answer">Any undergraduate or graduate student over 18. No prior hackathon experience needed!</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">How much does it cost?<span class="faq-arrow">▾</span></button>
+                    <div class="faq-answer">₹3,000 per team (2–4 members). Covers meals, snacks, swag, and a memorable weekend!</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What if I don't have a team?<span class="faq-arrow">▾</span></button>
+                    <div class="faq-answer">No worries! We'll have a team formation session at the start — most people find teammates there.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">What should I bring?<span class="faq-arrow">▾</span></button>
+                    <div class="faq-answer">Your laptop, charger, any hardware you might want to hack with, and a valid student ID.</div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Is travel reimbursed?<span class="faq-arrow">▾</span></button>
+                    <div class="faq-answer">We offer limited travel reimbursements for participants outside the Boston area. Apply early!</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>NovaHack</h3>
+                    <p>Made with ☕ by hackers, for hackers.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="mailto:hello@novahack.io">Contact</a>
+                    <a href="#">Code of Conduct</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#">𝕏</a>
+                    <a href="#">𝔽</a>
+                    <a href="#">𝕀</a>
+                </div>
+            </div>
+            <div class="footer-bottom">© 2026 NovaHack. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="modal">
+        <div class="modal">
+            <button class="modal-close" onclick="closeModal()">✕</button>
+            <h2>Register for NovaHack</h2>
+            <p>Applications are reviewed on a rolling basis.</p>
+            <form onsubmit="submitForm(event)">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="School / University" required>
+                <select required>
+                    <option value="">Select Track Preference</option>
+                    <option>Web3 & Blockchain</option>
+                    <option>AI & Machine Learning</option>
+                    <option>Health & Biotech</option>
+                    <option>Social Impact</option>
+                </select>
+                <input type="text" placeholder="GitHub Profile (optional)">
+                <button type="submit" class="btn-primary submit-btn">Submit Application</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
